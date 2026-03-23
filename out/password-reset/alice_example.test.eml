@@ -1,0 +1,25 @@
+﻿From: training@example.test
+To: alice@example.test
+Subject: Action required: verify your account
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="boundary_594c04abc2b34ee7805ff540ea8120ee"
+
+--boundary_594c04abc2b34ee7805ff540ea8120ee
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message contains an HTML part.
+
+--boundary_594c04abc2b34ee7805ff540ea8120ee
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+<p>Hi Alice Example,</p>
+<p>We detected unusual activity on your account. Please verify your access to avoid interruption.</p>
+<p><a href="http://localhost:8080/t/85873bb37fa84fb39b14234dfd363453">Review activity</a></p>
+<p style="color:#666;font-size:12px;margin-top:24px;">
+  This is a local security awareness simulation. If you reached this unexpectedly, close this message.
+</p>
+
+
+--boundary_594c04abc2b34ee7805ff540ea8120ee--
